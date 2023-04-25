@@ -29,4 +29,4 @@ Identação no python(TAB) significa um bloco de código, em outras linguagens d
 2.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
 Resposta:[https://github.com/GLzinhu/Caderno-digital/commit/eca7b81c029c051282df009192639668ce6072ec#diff-84890176493004608d9b9bc88bb5ef86e4931b415d91fbeca57e0fb710140717](https://github.com/GLzinhu/Caderno-digital/commit/eca7b81c029c051282df009192639668ce6072ec#diff-84890176493004608d9b9bc88bb5ef86e4931b415d91fbeca57e0fb710140717)
 
-2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade[https://github.com/GLzinhu/Caderno-digital/blob/main/idade.py](https://github.com/GLzinhu/Caderno-digital/blob/main/idade.py)
