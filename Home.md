@@ -24,3 +24,7 @@ Para sair do prompt do python digitar:
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação
 
 `(TAB)`
+
+# 2 - Exercicios de programação
+1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
+Resposta:[https://github.com/GLzinhu/Caderno-digital/commit/eca7b81c029c051282df009192639668ce6072ec#diff-84890176493004608d9b9bc88bb5ef86e4931b415d91fbeca57e0fb710140717](https://github.com/GLzinhu/Caderno-digital/commit/eca7b81c029c051282df009192639668ce6072ec#diff-84890176493004608d9b9bc88bb5ef86e4931b415d91fbeca57e0fb710140717)
