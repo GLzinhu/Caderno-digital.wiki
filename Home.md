@@ -44,8 +44,8 @@ R:Pesquisar o site renpy no google e fazer downlond do aplicativo, para criar o 
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R: define e = Character("SquidGame")
+R: define e = `Character("SquidGame")`
 
 3.4 - Como exibir a fala do personagem?
 
-R: e "Hey, então você é o novo participante?"
+R: e `"Hey, então você é o novo participante?"`
