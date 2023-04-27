@@ -36,7 +36,7 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R:
+R: O Ren'Py Visual Novel Engine é uma ferramenta motor de jogo de construção de jogos open source que facilita a criação de visual novels, um sub-gênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas. Ao contrário de outras ferramentas populares de visual novel, tais como NScripter, o Ren'Py juntou com Python
 
 3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
 
