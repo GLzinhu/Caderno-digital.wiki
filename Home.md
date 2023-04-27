@@ -36,16 +36,16 @@ Questões:
 
 3.1 - O que é RENPY?
 
-R: O Ren'Py Visual Novel Engine é uma ferramenta motor de jogo de construção de jogos open source que facilita a criação de visual novels, um sub-gênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas. Ao contrário de outras ferramentas populares de visual novel, tais como NScripter, o Ren'Py juntou com Python
+R:O Ren'Py Visual Novel Engine é uma ferramenta ([motor de jogo]de construção de jogos que facilita a criação de [visual novels], um subgênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
 
-3.2 - Como Fazemos para instalar e criar um novo jogo no RENPY?
+3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
-R:
+R:Pesquisar o site renpy no google e fazer downlond do aplicativo, para criar o jogo é necessário a criação de um novo projeto escolhendo as opções de estilização do site, após isso é preciso colocar a pasta na qual contem os códigos do jogo no vs code para poder programa-lo assim definindo os personagens, imagens, musicas, cenário e falas.
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: define e = Character("SquidGame")
 
 3.4 - Como exibir a fala do personagem?
 
-R:
+R: e "Hey, então você é o novo participante?"
