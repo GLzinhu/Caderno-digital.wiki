@@ -31,7 +31,7 @@ Resposta:[https://github.com/GLzinhu/Caderno-digital/commit/eca7b81c029c051282df
 
 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade[https://github.com/GLzinhu/Caderno-digital/blob/main/idade.py](https://github.com/GLzinhu/Caderno-digital/blob/main/idade.py)
 
-##3 - Game RENPY
+# 3 - Game RENPY
 Questões:
 
 3.1 - O que é RENPY?
