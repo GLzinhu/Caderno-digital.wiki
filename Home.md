@@ -49,3 +49,8 @@ R: define e = `Character("SquidGame")`
 3.4 - Como exibir a fala do personagem?
 
 R: e `"Hey, então você é o novo participante?"`
+
+# 4 - Menu interativo RENPY
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:
