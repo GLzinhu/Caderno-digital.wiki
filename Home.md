@@ -53,4 +53,23 @@ R: e `"Hey, então você é o novo participante?"`
 # 4 - Menu interativo RENPY
 4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
 
-R:
+R:Primeiro temos que decidir a pergunta a ser feita, depois disso determinar as respostas, uma para sim e outra para não, após isso colocar aas ações a serem feitas depois da decisão tomada. A seguir um exemplo do codigo. menu:
+
+`"Não vou matar aula.":`
+    `jump aula1`
+
+`"Sim,vamos vai ser legal.":`
+    `jump aula2`
+label aula1:
+
+`b "Eu não faço essse tipo de coisa."`
+
+`jump marry`
+label aula2:
+
+`b "Para onde iremos ir? O que vamos fazer?."`
+
+`jump marry`
+label marry:
+
+`b "De qualquer modo é melhor ir para a aula"`
