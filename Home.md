@@ -76,8 +76,15 @@ label marry:
 
 # 5 - Exercícios Python
 5.1 - Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].
+`nome=input ("Qual o seu nome?")`
+`print ('Seja bem vindo/a ' + nome)`
 
 5.2 - Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.
+`f=input ("Qaul a temperatura em °F?")`
+`x=float (f)`
+`print (x)`
+`c= 5 * ((f-32) / 9)`
+`print (c)`
 
 C = 5 * ((F-32) / 9).
 
